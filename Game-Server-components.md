@@ -18,7 +18,7 @@ Appears to be a compiled language, possibly for unique power/item effects.
 
 ### GBID
 
-Game Balance ID.
+Game Balance ID. A 32-bit integer created by hashing a string.
 
 ACD (ActorCommonData) objects have a GBID field which can be used to resolve in-world items to GameBalance SNO structures, and determine attributes such as item type, quality, etc.
 
